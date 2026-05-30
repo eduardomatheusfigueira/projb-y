@@ -1,0 +1,227 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[portuguese]{babel}
+\usepackage{geometry}
+\geometry{top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm}
+
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    pdftitle={Programa de Necessidades Arquitetonico},
+    pdfpagemode=FullScreen,
+}
+
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+
+% Color Definitions
+\definecolor{primary}{HTML}{1A202C}
+\definecolor{secondary}{HTML}{4A5568}
+\definecolor{lightbg}{HTML}{F8FAFC}
+\definecolor{bordercolor}{HTML}{E2E8F0}
+\definecolor{accent}{HTML}{1E3A8A}
+\definecolor{warningred}{HTML}{B91C1C}
+\definecolor{warningbg}{HTML}{FEF2F2}
+
+% Font styling for sections
+\titleformat{\section}{\color{primary}\normalfont\Large\bfseries}{\thesection}{1em}{}[{\color{bordercolor}\titlerule}]
+\titleformat{\subsection}{\color{primary}\normalfont\large\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\color{accent}\normalfont\normalsize\bfseries}{\thesubsubsection}{1em}{}
+
+% Header and Footer setup
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\color{secondary}\small Programa de Necessidades Arquitetônico (PN-ARQ)}
+\fancyfoot[R]{\color{secondary}\small Página \thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Callout Box Setup
+\newtcolorbox{importantbox}[1][]{
+    colback=warningbg,
+    colframe=warningred,
+    fonttitle=\bfseries\color{white},
+    title=PREVENÇÃO DE FUGAS E SEGURANÇA (CATPROOF),
+    sharp corners,
+    boxrule=1.5pt,
+    leftrule=4pt,
+    arc=0mm,
+    #1
+}
+
+\begin{document}
+
+% Title Page / Header
+\begin{center}
+    {\color{accent}\Huge\bfseries PROGRAMA DE NECESSIDADES} \\[0.2cm]
+    {\color{accent}\Huge\bfseries ARQUITETÔNICO (PN-ARQ)} \\[0.4cm]
+    \rule{\linewidth}{1.5pt}
+\end{center}
+
+\vspace{0.3cm}
+
+\textbf{PROJETO:} Residência Unifamiliar Térrea \\
+\textbf{LOCALIZAÇÃO:} Rua Urupês, nº 2318 – Jardim São Roque III, Foz do Iguaçu - PR (Lote 0124, Quadra 26) \\
+\textbf{ÁREA CONSTRUÍDA ALVO:} 100,00 m$^2$ (Área Coberta) \\
+\textbf{DIRETRIZES DE REFERÊNCIA:} ABNT NBR 16636-2 (Fase de Preparação e Elaboração)
+
+\section{Diretrizes Conceituais e Partido Arquitetônico}
+
+A residência será projetada estritamente em um único pavimento (térrea), priorizando a acessibilidade universal, a integração visual com o pátio interno/paisagismo e a segurança física de felinos (prevenção de fugas/enclausuramento seguro).
+
+\subsection{Estética e Linguagem Visual}
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{Fachada Acolhedora:} Estilo tradicional e afetivo. Telhado aparente (telhas cerâmicas ou similares), janelas generosas com molduras e beirais charmosos.
+    \item \textbf{Transições Internas:} Uso de arcos de alvenaria nas passagens de ambientes internos, proporcionando ritmo espacial e sensação clássica de acolhimento.
+    \item \textbf{Materialidade:} 
+    \begin{itemize}[label=-]
+        \item Tijolinho aparente natural em pontos estratégicos (pilares, painéis decorativos). \textbf{Vedação absoluta ao uso de tijolo pintado.}
+        \item Esquadrias metálicas ou de alumínio na cor preta, promovendo contraste elegante com os materiais naturais.
+    \end{itemize}
+    \item \textbf{Paleta de Cores:}
+    \begin{itemize}[label=-]
+        \item \textit{Externa:} Tons claros e quentes (off-white, areia, fendi), evitando o branco puro para mitigar ofuscamento sob o sol.
+        \item \textit{Interna:} Base neutra clara para refletir a iluminação natural, com armários da cozinha em cores vibrantes e personalizadas na marcenaria.
+    \end{itemize}
+\end{itemize}
+
+\section{Setorização e Requisitos dos Ambientes}
+
+\subsection{2.1. Hall de Entrada (Transição, Higiene e Eclusa)}
+Espaço de recepção projetado como barreira sanitária (``ambiente limpo'') e eclusa de segurança para os pets.
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{Função:} Transição segura da rua, troca de calçados e contenção física de felinos.
+    \item \textbf{Mobiliário/Equipamentos:} Sapateira embutida, banco de apoio de madeira, cabideiro de parede.
+    \item \textbf{Diferencial Técnico:} Piso cerâmico/porcelanato de fácil limpeza. Porta dupla ou sistema de eclusa física para evitar fugas acidentais de gatos para a rua.
+\end{itemize}
+
+\subsection{2.2. Zona Íntima}
+
+\subsubsection{A. Suíte Principal + Closet + Banheiro Privativo}
+Santuário exclusivo para relaxamento e descanso (atividades de se vestir e maquiar ficam restritas ao closet e banheiro).
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{Dormitório (13,00 m$^2$):} Layout planejado para cama Queen Size com circulação livre em três lados. Criados-mudos em ambas as laterais com tomadas para luminárias de leitura. Baú funcional/decorativo aos pés da cama. Tapete confortável cobrindo a área ao redor da cama (tato quente).
+    \item \textbf{Closet Integrado (4,50 m$^2$):} Armários planejados sem portas ou com portas de correr leves. Espelho de corpo inteiro e iluminação direta para vestuário. Possibilidade de isolamento acústico/visual da área de dormir.
+    \item \textbf{Banheiro da Suíte (5,50 m$^2$):} \textit{WC Dividido}: Vaso sanitário e box de banho em cabines fechadas independentes da bancada de pias. Bancada com cuba dupla. Abertura para jardim privativo interno (vegetação no banho com privacidade). Iluminação zenital por claraboia.
+\end{itemize}
+
+\subsubsection{B. Escritório Flexível / Quarto de Hóspedes (9,50 m$^2$)}
+Ambiente híbrido e inteligente que exige isolamento acústico para permitir trabalho focado.
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{Uso Escritório:} Bancada de trabalho setorizada para uso simultâneo de duas pessoas. Espaço reservado para penteadeira com espelho camarim e gaveteiros organizadores.
+    \item \textbf{Uso Hóspedes:} Sofá-cama planejado ou bicama embutida projetada para acomodar confortavelmente até 3 pessoas nas visitas.
+\end{itemize}
+
+\subsection{2.3. Zona Social}
+
+\subsubsection{A. Sala de Estar e TV (17,50 m$^2$)}
+Centro de convívio diurno com forte apelo à leitura e lazer.
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{Layout:} Sofá confortável, tapete amplo e macio, estante de livros embutida.
+    \item \textbf{Conexão:} Integração visual por grandes aberturas de vidro voltadas para o pátio interno (Quintal Central).
+\end{itemize}
+
+\subsubsection{B. Cozinha Integrada (11,00 m$^2$)}
+Espaço prático e social, conectado diretamente à área social e externa.
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{Layout:} Ilha central para cozimento (cooktop) ou refeições rápidas. Armários planejados com marcenaria em cores vibrantes.
+    \item \textbf{Iluminação:} Iluminação zenital (claraboia) e forro de gesso liso branco/claro para dispersão da luz natural.
+    \item \textbf{Conexões:} Acesso direto para o Quintal de Serviços e Lavanderia.
+\end{itemize}
+
+\subsubsection{C. Área de Lazer Integrável (Varanda Gourmet) (10,00 m$^2$)}
+Varanda coberta contígua à cozinha com fechamento em portas de correr de vidro de abertura total.
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{Equipamentos:} Churrasqueira em alvenaria revestida, balcão de apoio com pia e espaço para mesa compacta de refeições.
+\end{itemize}
+
+\subsubsection{D. Banheiro Social / WC Comum (3,50 m$^2$)}
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{Estética:} Revestimento das paredes em azulejos pequenos tipo metrô (subway tiles) com rejunte contrastante preto.
+    \item \textbf{Equipamentos:} Vaso sanitário, bancada simples de lavatório e box de banho comprido padrão.
+\end{itemize}
+
+\subsection{2.4. Zona de Serviços (Lavanderia) (4,50 m$^2$)}
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{Acesso Duplo:} Entrada interna pela área de circulação e saída direta para o quintal de serviços.
+    \item \textbf{Equipamentos:} Tanque esculpido, espaço para máquina lava-e-seca e armário de produtos de limpeza.
+\end{itemize}
+
+\section{Prevenção de Fugas e Segurança de Felinos (Catproof)}
+
+Como característica do projeto, devem ser previstas soluções integradas de proteção e segurança que evitem a fuga dos gatos da residência para as áreas vizinhas e vias públicas.
+
+\begin{importantbox}
+    \begin{itemize}[label=\textbullet, leftmargin=*]
+        \item \textbf{Zonas de Contenção:} O Hall de Entrada deve funcionar como eclusa (porta dupla física de contenção). Todas as janelas e esquadrias transitáveis por felinos com acesso à área externa não protegida devem possuir telas de proteção integradas.
+        \item \textbf{Quintal Central (Pátio Interno) Enclausurado:} O pátio interno descoberto deve possuir fechamento superior com tela de proteção discreta de alta resistência, garantindo o banho de sol seguro e ventilação natural dos cômodos vizinhos.
+    \end{itemize}
+\end{importantbox}
+
+\newpage
+
+\section{Matriz de Dimensionamento e Área Construída Alvo}
+
+Para atingir a meta contratual de \textbf{100,00 m$^2$ de Área Construída Coberta}, a soma das áreas úteis internas dos ambientes foi readequada para \textbf{90,00 m$^2$}. A diferença de \textbf{10,00 m$^2$} (aproximadamente 10\% da área construída) é reservada para a espessura das paredes e elementos estruturais de alvenaria.
+
+\begin{table}[h!]
+    \centering
+    \caption{Tabela de Dimensionamento de Áreas}
+    \vspace{0.2cm}
+    \small
+    \begin{tabular}{llp{7cm}cc}
+        \toprule
+        \textbf{Zona} & \textbf{Compartimento} & \textbf{Elementos e Mobiliário Chave} & \textbf{Área} & \textbf{Tipo} \\
+        \midrule
+        Acesso & Hall de Entrada & Sapateira, banco, cabideiro de parede & 3,00 m$^2$ & Coberta \\
+        Íntima & Suíte Principal & Cama Queen, criados-mudos, baú, tapete & 13,00 m$^2$ & Coberta \\
+        Íntima & Closet Integrado & Armários planejados, espelho camarim & 4,50 m$^2$ & Coberta \\
+        Íntima & Banheiro da Suíte & Cubas duplas, box e vaso isolados & 5,50 m$^2$ & Coberta \\
+        Íntima & Escritório / Hóspedes & Estações de trabalho, penteadeira, sofá-cama & 9,50 m$^2$ & Coberta \\
+        Social & Sala de Estar e TV & Sofá, estante de livros & 17,50 m$^2$ & Coberta \\
+        Social & Cozinha Integrada & Ilha de preparo, claraboia, armários & 11,00 m$^2$ & Coberta \\
+        Social & Banheiro Social & Box de banho, bacia sanitária, bancada retrô & 3,50 m$^2$ & Coberta \\
+        Social & Varanda Frontal & Varanda profunda para rede de descanso & 8,00 m$^2$ & Coberta \\
+        Social & Área de Lazer & Churrasqueira, pia, mesa de apoio & 10,00 m$^2$ & Coberta \\
+        Serviço & Lavanderia & Tanque, lava-e-seca, armário multiuso & 4,50 m$^2$ & Coberta \\
+        \midrule
+        & \textbf{SOMA ÚTIL COBERTA} & & \textbf{90,00 m$^2$} & \\
+        & Paredes/Estrutura (10\%) & Alvenarias de fechamento & 10,00 m$^2$ & \\
+        & \textbf{ÁREA CONSTRUÍDA} & & \textbf{100,00 m$^2$} & \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Áreas Externas e Descobertas (Não Computadas na Área Coberta)}
+
+\begin{table}[h!]
+    \centering
+    \small
+    \begin{tabular}{llp{7cm}c}
+        \toprule
+        \textbf{Zona} & \textbf{Ambiente} & \textbf{Elementos e Mobiliário Chave} & \textbf{Área Estimada} \\
+        \midrule
+        Externa & Quintal Central & Árvore central, piso permeável, tela superior & 20,00 m$^2$ \\
+        Externa & Quintal Frontal & Jardim de entrada, rampa de acesso, vagas & Sob consulta \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\vspace{0.5cm}
+\begin{center}
+    \rule{0.5\linewidth}{0.5pt} \\
+    \vspace{0.2cm}
+    \textit{\color{secondary}\small Este documento representa o referencial de necessidades do cliente, conforme as exigências da norma técnica ABNT NBR 16636-2.}
+\end{center}
+
+\end{document}

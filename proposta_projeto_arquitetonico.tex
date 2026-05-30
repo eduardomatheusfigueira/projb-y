@@ -1,0 +1,187 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[portuguese]{babel}
+\usepackage{geometry}
+\geometry{top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm}
+
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    pdftitle={Proposta de Prestacao de Servicos de Arquitetura},
+    pdfpagemode=FullScreen,
+}
+
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+
+% Color Definitions
+\definecolor{primary}{HTML}{1A202C}
+\definecolor{secondary}{HTML}{4A5568}
+\definecolor{lightbg}{HTML}{F8FAFC}
+\definecolor{bordercolor}{HTML}{E2E8F0}
+\definecolor{accent}{HTML}{1E3A8A}
+
+% Font styling for sections
+\titleformat{\section}{\color{primary}\normalfont\Large\bfseries}{\thesection}{1em}{}[{\color{bordercolor}\titlerule}]
+\titleformat{\subsection}{\color{primary}\normalfont\large\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\color{accent}\normalfont\normalsize\bfseries}{\thesubsubsection}{1em}{}
+
+% Header and Footer setup
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\color{secondary}\small Proposta de Projeto Arquitetônico Residencial}
+\fancyfoot[R]{\color{secondary}\small Página \thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Callout Box Setup
+\newtcolorbox{importantbox}[1][]{
+    colback=lightbg,
+    colframe=accent,
+    fonttitle=\bfseries\color{white},
+    title=AJUSTES ESPECIAIS (CONDIÇÃO DE AMIZADE),
+    sharp corners,
+    boxrule=1.5pt,
+    leftrule=4pt,
+    arc=0mm,
+    #1
+}
+
+\begin{document}
+
+% Title Page / Header
+\begin{center}
+    {\color{accent}\Huge\bfseries PROPOSTA DE PRESTAÇÃO DE SERVIÇOS} \\[0.3cm]
+    {\color{secondary}\Large\bfseries PROJETO ARQUITETÔNICO RESIDENCIAL} \\[0.5cm]
+    \rule{\linewidth}{1.5pt}
+\end{center}
+
+\vspace{0.5cm}
+
+Este documento apresenta a proposta comercial e o planejamento detalhado para o desenvolvimento do projeto arquitetônico da sua nova residência familiar.
+
+\section{Interpretação do Pedido}
+
+Com base na nossa conversa inicial e no planejamento financeiro da família, identificamos as seguintes premissas:
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{Orçamento de Execução da Obra:} A família tem previsto o montante de \textbf{R\$ 400.000,00} para a execução total da obra.
+    \item \textbf{Finalidade:} Residência unifamiliar sob medida, otimizando ao máximo o aproveitamento de área e custos de construção.
+    \item \textbf{Forma de Cobrança do Projeto:} Condições especiais para amigos (30\% de entrada + 70\% diluídos proporcionalmente por etapa de entrega, calculados com base no Padrão Baixo e com 10\% de desconto de cortesia).
+\end{itemize}
+
+Para auxiliar no planejamento de tamanho da casa, utilizamos os custos unitários de referência do \textbf{Sinduscon-PR (CUB/m$^2$ - Abril/2026)} para residências monofamiliares (padrão R-1). Isso nos dá a estimativa de tamanho viável para cada padrão de acabamento dentro do orçamento de R\$ 400.000,00:
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Padrão Baixo} (R\$ 2.556,34 / m$^2$): Área de construção estimada em \textbf{156,47 m$^2$}.
+    \item \textbf{Padrão Médio/Normal} (R\$ 3.192,47 / m$^2$): Área de construção estimada em \textbf{125,29 m$^2$}.
+    \item \textbf{Padrão Alto} (R\$ 3.896,57 / m$^2$): Área de construção estimada em \textbf{102,65 m$^2$}.
+\end{enumerate}
+
+\section{Referência Comercial (Tabelas de Honorários)}
+
+Propomos o desenvolvimento do projeto de arquitetura completo, desde as etapas de concepção espacial até o detalhamento técnico construtivo.
+
+Abaixo, apresentamos os valores de referência comercial baseados na \textbf{Tabela 5 do CAU/BR (Módulo I - Remuneração do Projeto Arquitetônico)} para a Faixa 1 (projetos de até 250 m$^2$) sobre o custo de execução da obra (R\$ 400.000,00):
+
+\begin{table}[h!]
+    \centering
+    \caption{Tabela de Honorários de Referência (CAU/BR)}
+    \vspace{0.2cm}
+    \begin{tabular}{llcr}
+        \toprule
+        \textbf{Opção de Padrão} & \textbf{Classificação CAU/BR} & \textbf{Taxa de Honorários} & \textbf{Valor de Tabela} \\
+        \midrule
+        Padrão Baixo & Categoria II & 8,39\% & R\$ 33.560,00 \\
+        \textbf{Padrão Médio (Recomendado)} & Categoria III & \textbf{9,61\%} & \textbf{R\$ 38.440,00} \\
+        Padrão Alto & Categoria IV & 11,00\% & R\$ 44.000,00 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\textit{Nota: Os honorários cobrem o projeto arquitetônico completo. Projetos complementares (estrutural, elétrico, hidrossanitário) e taxas de aprovação de órgãos municipais não estão inclusos.}
+
+\begin{importantbox}
+    Como forma de cortesia para a família, faremos as seguintes flexibilizações sobre os valores comerciais padrão:
+    \begin{enumerate}[leftmargin=*]
+        \item \textbf{Mudança de Entrada:} Entrada facilitada de \textbf{30\%} no fechamento do contrato (em vez da recomendação padrão de 50\%).
+        \item \textbf{Base de Cobrança Reduzida + Desconto Adicional:} Em vez de faturar conforme a tipologia real final (Padrão Médio ou Alto), os honorários serão calculados utilizando a base de \textbf{Padrão Baixo (R\$ 33.560,00)}. Sobre este valor, será aplicado um \textbf{desconto especial de 10\%}.
+    \end{enumerate}
+    \begin{itemize}[label=\textbullet, leftmargin=*]
+        \item \textbf{Cálculo Final:} R\$ 33.560,00 (Padrão Baixo) - 10\% (Desconto) = \textbf{R\$ 30.204,00}
+        \item \textbf{Economia Real:} Economia de \textbf{R\$ 8.236,00} (em relação ao valor de tabela para Padrão Médio) ou \textbf{R\$ 13.796,00} (para Padrão Alto).
+    \end{itemize}
+\end{importantbox}
+
+\section{Como Funciona Cada Etapa do Projeto}
+
+O processo de projetação é estruturado em etapas lógicas e sucessivas para garantir que a casa atenda perfeitamente à rotina da família, respeite a legislação e seja executável sem surpresas na obra.
+
+\subsection{Etapa 1: Estudo Preliminar (EP-ARQ)}
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{O que é feito:} É o primeiro passo prático do projeto. A partir do programa de necessidades da família e do levantamento topográfico do terreno, elaboramos os primeiros estudos de implantação e zoneamento da casa.
+    \item \textbf{Entregáveis:} 
+    \begin{itemize}[label=-]
+        \item Plantas de layout humanizadas preliminares (distribuição dos cômodos).
+        \item Cortes esquemáticos para compreensão de alturas e níveis.
+        \item Estudos volumétricos/maquetes 3D iniciais da fachada e volumetria.
+    \end{itemize}
+    \item \textbf{Objetivo:} Validar a disposição geral dos ambientes e o conceito visual da casa antes de avançar para detalhamentos técnicos.
+\end{itemize}
+
+\subsection{Etapa 2: Anteprojeto e Projeto Legal (AP-ARQ)}
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{O que é feito:} Detalhamento do estudo preliminar aprovado. Aqui são definidas e dimensionadas as alvenarias, estruturas, aberturas (portas e janelas) e acabamentos gerais. Simultaneamente, é gerado o \textbf{Projeto Legal} para aprovação junto aos órgãos públicos (Prefeitura).
+    \item \textbf{Entregáveis:}
+    \begin{itemize}[label=-]
+        \item Desenhos técnicos de plantas, cortes e fachadas com cotas precisas.
+        \item Planta de implantação geral e locação da cobertura.
+        \item Pranchas e formulários específicos exigidos pela prefeitura local para licenciamento.
+    \end{itemize}
+    \item \textbf{Objetivo:} Obter o alvará de construção e consolidar o projeto geometricamente.
+\end{itemize}
+
+\subsection{Etapa 3: Projeto para Execução (PE-ARQ) \& Compatibilização (CO-ARQ)}
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{O que é feito:} É o projeto detalhado que vai para o canteiro de obras. Todas as especificações de materiais, detalhes construtivos (impermeabilizações, revestimentos, paginação de pisos) e desenhos de montagem são elaborados. Também realizamos a coordenação e compatibilização com os projetos complementares (estrutural, elétrico e hidráulico) para evitar interferências físicas na obra.
+    \item \textbf{Entregáveis:}
+    \begin{itemize}[label=-]
+        \item Plantas de detalhamento construtivo e cotas de execução de paredes e acabamentos.
+        \item Paginações de pisos e azulejos.
+        \item Quadros e detalhamentos de esquadrias (portas e janelas).
+        \item Memorial descritivo especificando os materiais a serem utilizados.
+    \end{itemize}
+    \item \textbf{Objetivo:} Fornecer todas as informações necessárias para orçamentação final exata e execução fiel da construção.
+\end{itemize}
+
+\section{Cronograma de Faturamento Ajustado}
+
+O pagamento será realizado de forma proporcional à complexidade de cada fase de entrega (conforme Tabela 6 do CAU/BR), aplicando o \textbf{desconto de 10\% sobre o valor base de Padrão Baixo} (R\$ 33.560,00), resultando no custo de \textbf{R\$ 30.204,00} para o projeto completo:
+
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{Custo Total com Desconto Familiar:} \textbf{R\$ 30.204,00}
+    \item \textbf{Sinal / Entrada (30\% no fechamento do contrato):} \textbf{R\$ 9.061,20}
+    \item \textbf{Saldo Remanescente (70\% diluído nas etapas):} \textbf{R\$ 21.142,80}, faturados após a conclusão de cada fase de entrega:
+    \begin{itemize}[label=-]
+        \item \textbf{Entrega do Estudo Preliminar (10\% do saldo):} \textbf{R\$ 2.114,28}
+        \item \textbf{Entrega do Anteprojeto / Projeto Legal (30\% do saldo):} \textbf{R\$ 6.342,84}
+        \item \textbf{Entrega do Projeto Executivo / Compatibilização (60\% do saldo):} \textbf{R\$ 12.685,68}
+    \end{itemize}
+\end{itemize}
+
+\section*{Origem dos Custos}
+\begin{itemize}[label=\textbullet, leftmargin=*]
+    \item \textbf{Área e Tipologias:} Calculadas com base no \textbf{CUB/PR (NBR 12.721) de Abril/2026} emitido pelo Sinduscon-PR.
+    \item \textbf{Honorários de Projeto:} Calculados seguindo as tabelas oficiais e metodologias homologadas pelo \textbf{CAU/BR (Resolução nº 64/2013)}.
+    \item \textbf{Cronograma de Faturamento:} Modelado a partir da \textbf{Tabela 6 (Parcelamento de Honorários por Etapas)} das tabelas do CAU/BR.
+\end{itemize}
+
+\end{document}

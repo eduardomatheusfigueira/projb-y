@@ -24,15 +24,15 @@ As partes acima identificadas convencionam, ajustam e contratam a prestação de
 
 ### **1. CLÁUSULA PRIMEIRA: DO OBJETO E ESPECIFICAÇÕES**
 
-1.1. O objeto deste contrato é a prestação de serviços profissionais de Arquitetura para a elaboração de **Projeto Arquitetônico Completo** para uma **residência unifamiliar térrea**, com área estimada de construção entre **100 m² e 150 m²**.
+1.1. O objeto deste contrato é a prestação de serviços profissionais de Arquitetura para a elaboração de **Projeto Arquitetônico Completo** para uma **residência unifamiliar térrea**, com área estimada de construção de até **150 m²**.
 
 1.2. O projeto será desenvolvido especificamente para o imóvel localizado no seguinte endereço:
+*   **Endereço:** Rua Urupês, nº 2318
+*   **Loteamento:** Jardim São Roque III
 *   **Lote:** Lote 0124 | **Quadra:** Quadra 26
-*   **Loteamento:** São Roque III
 *   **Município:** Foz do Iguaçu - PR
-*   **Referência Técnica:** Levantamento topográfico referenciado no arquivo *LOTE 0124 Q-26 SÃO ROQUE III.pdf*.
 
-1.3. O projeto será elaborado em conformidade com as diretrizes das normas técnicas brasileiras NBR 13531 (Elaboração de projetos de edificações - Atividades técnicas) e NBR 13532 (Elaboração de projetos de edificações - Arquitetura).
+1.3. O projeto será elaborado em conformidade com as diretrizes das normas técnicas brasileiras ABNT NBR 16636 (Elaboração de projetos de edificações - Atividades técnicas - Partes 1 e 2).
 
 ---
 
@@ -64,14 +64,14 @@ As partes acima identificadas convencionam, ajustam e contratam a prestação de
 
 ### **4. CLÁUSULA QUARTA: DOS HONORÁRIOS E FORMA DE PAGAMENTO**
 
-4.1. Pelos serviços contratados na Cláusula Primeira, o **CONTRATANTE** pagará ao **CONTRATADO** o valor total de **R$ 26.848,00** (vinte e seis mil, oitocentos e quarenta e oito reais), quantia já contemplando a aplicação de condição especial de cortesia (desconto de 20% sobre a tabela padrão CAU/BR para Padrão Baixo).
+4.1. Pelos serviços contratados na Cláusula Primeira, o **CONTRATANTE** pagará ao **CONTRATADO** o valor total de **R$ 30.204,00** (trinta mil, duzentos e quatro reais), quantia já contemplando a aplicação de condição especial de cortesia (desconto de 10% sobre a tabela padrão CAU/BR para Padrão Baixo).
 
 4.2. O pagamento dos honorários será realizado de forma parcelada, vinculado ao sinal de contrato e aos aceites formais das entregas, conforme cronograma abaixo:
 
-*   **Sinal / Entrada:** **R$ 8.054,40** (30% do total), pago no ato de assinatura deste contrato.
-*   **Etapa 1 (Estudo Preliminar):** **R$ 1.879,36** (7% do total, equivalente a 10% do saldo de 70%), pago mediante assinatura do Termo de Aceite do Estudo Preliminar.
-*   **Etapa 2 (Anteprojeto/Projeto Legal):** **R$ 5.638,08** (21% do total, equivalente a 30% do saldo de 70%), pago mediante assinatura do Termo de Aceite do Anteprojeto/Projeto Legal.
-*   **Etapa 3 (Projeto Executivo):** **R$ 11.276,16** (42% do total, equivalente a 60% do saldo de 70%), pago mediante a entrega final e assinatura do Termo de Aceite do Projeto Executivo.
+*   **Sinal / Entrada:** **R$ 9.061,20** (30% do total), pago no ato de assinatura deste contrato.
+*   **Etapa 1 (Estudo Preliminar):** **R$ 2.114,28** (7% do total, equivalente a 10% do saldo de 70%), pago mediante assinatura do Termo de Aceite do Estudo Preliminar.
+*   **Etapa 2 (Anteprojeto/Projeto Legal):** **R$ 6.342,84** (21% do total, equivalente a 30% do saldo de 70%), pago mediante assinatura do Termo de Aceite do Anteprojeto/Projeto Legal.
+*   **Etapa 3 (Projeto Executivo):** **R$ 12.685,68** (42% do total, equivalente a 60% do saldo de 70%), pago mediante a entrega final e assinatura do Termo de Aceite do Projeto Executivo.
 
 4.3. Os pagamentos deverão ser realizados via [PIX / Transferência Bancária] na conta a ser indicada pelo **CONTRATADO**, em até 05 (cinco) dias úteis após a entrega técnica ou assinatura do respectivo termo de aceite.
 
@@ -123,3 +123,99 @@ ________________________________________________
 **Testemunha 1:** _______________________________ (Nome e CPF)
 
 **Testemunha 2:** _______________________________ (Nome e CPF)
+
+---
+
+### **ANEXO I – TERMO DE ACEITE FORMAL: ESTUDO PRELIMINAR (EP-ARQ)**
+
+**TERMO DE ACEITE E LIBERAÇÃO DE ETAPA – ESTUDO PRELIMINAR**
+
+Referente ao **Instrumento Particular de Contrato de Prestação de Serviços de Projeto Arquitetônico Residencial** firmado em [Dia] de [Mês] de [Ano].
+
+**CONTRATANTE:** [Nome do Cliente]  
+**CONTRATADO:** [Seu Nome Completo]
+
+Pelo presente instrumento, o **CONTRATANTE** declara ter recebido e revisado os produtos e documentos técnicos referentes à **Fase 1: Estudo Preliminar (EP-ARQ)**, manifestando seu **ACEITE FORMAL E IRREVOGÁVEL** quanto aos estudos de layout e volumetria residencial apresentados.
+
+**DECLARAÇÕES E CONDICIONANTES:**
+
+1. O **CONTRATANTE** aprova o conceito geral, a setorização, o layout de mobiliário preliminar e as soluções volumétricas apresentadas nesta etapa.
+2. As partes reconhecem que a assinatura deste termo encerra formalmente a **Fase 1 (Estudo Preliminar)**, servindo como base técnica imutável para a elaboração do Anteprojeto e Projeto Legal.
+3. Conforme estabelecido na **Cláusula Terceira** do contrato principal, quaisquer alterações posteriores solicitadas pelo CONTRATANTE sobre o layout ou volumetria aqui aprovados serão caracterizadas como retrabalho e estarão sujeitas às limitações e custos adicionais previstos nas subcláusulas 3.2.2 e 3.2.3.
+4. O **CONTRATANTE** autoriza formalmente o **CONTRATADO** a iniciar os trabalhos da **Fase 2: Anteprojeto e Projeto Legal (AP-ARQ)**.
+
+Foz do Iguaçu - PR, ______ de ________________ de 20____.
+
+<br>
+
+________________________________________________
+**CONTRATANTE**
+
+<br>
+
+________________________________________________
+**CONTRATADO**
+
+---
+
+### **ANEXO II – TERMO DE ACEITE FORMAL: ANTEPROJETO E PROJETO LEGAL (AP-ARQ)**
+
+**TERMO DE ACEITE E LIBERAÇÃO DE ETAPA – ANTEPROJETO E PROJETO LEGAL**
+
+Referente ao **Instrumento Particular de Contrato de Prestação de Serviços de Projeto Arquitetônico Residencial** firmado em [Dia] de [Mês] de [Ano].
+
+**CONTRATANTE:** [Nome do Cliente]  
+**CONTRATADO:** [Seu Nome Completo]
+
+Pelo presente instrumento, o **CONTRATANTE** declara ter recebido e revisado os produtos e documentos técnicos referentes à **Fase 2: Anteprojeto e Projeto Legal (AP-ARQ)**, manifestando seu **ACEITE FORMAL E IRREVOGÁVEL** quanto à definição técnica e aos desenhos destinados à aprovação municipal.
+
+**DECLARAÇÕES E CONDICIONANTES:**
+
+1. O **CONTRATANTE** aprova as dimensões dos cômodos, espessuras de paredes, localizações de esquadrias e demais especificações técnicas representadas nos desenhos desta etapa, os quais servirão de base para o protocolo na Prefeitura Municipal.
+2. As partes reconhecem que a assinatura deste termo encerra formalmente a **Fase 2 (Anteprojeto e Projeto Legal)**, a qual servirá como base imutável para o desenvolvimento do Projeto Executivo.
+3. Conforme estabelecido na **Cláusula Terceira** do contrato principal, quaisquer alterações posteriores solicitadas pelo CONTRATANTE sobre as dimensões ou o projeto de aprovação aqui acordados serão caracterizadas como retrabalho, sujeitando-se às penalidades e custos adicionais das subcláusulas 3.2.2 e 3.2.3.
+4. O **CONTRATANTE** autoriza formalmente o **CONTRATADO** a iniciar os trabalhos da **Fase 3: Projeto para Execução e Compatibilização (PE-ARQ)**.
+
+Foz do Iguaçu - PR, ______ de ________________ de 20____.
+
+<br>
+
+________________________________________________
+**CONTRATANTE**
+
+<br>
+
+________________________________________________
+**CONTRATADO**
+
+---
+
+### **ANEXO III – TERMO DE ACEITE FORMAL: PROJETO PARA EXECUÇÃO E COMPATIBILIZAÇÃO (PE-ARQ)**
+
+**TERMO DE ACEITE DE ETAPA E RECEBIMENTO FINAL – PROJETO EXECUTIVO**
+
+Referente ao **Instrumento Particular de Contrato de Prestação de Serviços de Projeto Arquitetônico Residencial** firmado em [Dia] de [Mês] de [Ano].
+
+**CONTRATANTE:** [Nome do Cliente]  
+**CONTRATADO:** [Seu Nome Completo]
+
+Pelo presente instrumento, o **CONTRATANTE** declara ter recebido e revisado os produtos, desenhos executivos, memoriais descritivos de acabamentos e compatibilizações técnicas finais correspondentes à **Fase 3: Projeto para Execução e Compatibilização (PE-ARQ)**, manifestando seu **ACEITE FORMAL E RECEBIMENTO FINAL** do projeto contratado.
+
+**DECLARAÇÕES E CONDICIONANTES:**
+
+1. O **CONTRATANTE** declara-se satisfeito e plenamente de acordo com todos os detalhamentos construtivos, especificações de materiais, paginações e interfaces compatibilizadas desenvolvidas pelo **CONTRATADO**.
+2. A assinatura deste termo atesta a conclusão integral dos serviços de arquitetura previstos e contratados sob o **Instrumento Particular de Contrato de Prestação de Serviços de Projeto Arquitetônico Residencial** principal, restando cumprido o objeto principal por parte do **CONTRATADO**.
+3. O **CONTRATANTE** declara-se ciente de que quaisquer modificações solicitadas a partir desta data no Projeto Executivo finalizado estarão sujeitas a honorários de retrabalho adicionais, a serem pactuados mediante novo Aditivo Contratual.
+4. Fica formalizada a entrega definitiva do projeto arquitetônico residencial em formato digital.
+
+Foz do Iguaçu - PR, ______ de ________________ de 20____.
+
+<br>
+
+________________________________________________
+**CONTRATANTE**
+
+<br>
+
+________________________________________________
+**CONTRATADO**

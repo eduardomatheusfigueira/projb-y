@@ -10,7 +10,7 @@ Este documento apresenta a proposta comercial e o planejamento detalhado para o 
 Com base na nossa conversa inicial e no planejamento financeiro da família, identificamos as seguintes premissas:
 *   **Orçamento de Execução da Obra:** A família tem previsto o montante de **R$ 400.000,00** para a execução total da obra.
 *   **Finalidade:** Residência unifamiliar sob medida, otimizando ao máximo o aproveitamento de área e custos de construção.
-*   **Forma de Cobrança do Projeto:** Condições especiais para amigos (30% de entrada + 70% diluídos proporcionalmente por etapa de entrega, calculados com base no Padrão Baixo e com 20% de desconto de cortesia).
+*   **Forma de Cobrança do Projeto:** Condições especiais para amigos (30% de entrada + 70% diluídos proporcionalmente por etapa de entrega, calculados com base no Padrão Baixo e com 10% de desconto de cortesia).
 
 Para auxiliar no planejamento de tamanho da casa, utilizamos os custos unitários de referência do **Sinduscon-PR (CUB/m² - Abril/2026)** para residências monofamiliares (padrão R-1). Isso nos dá a estimativa de tamanho viável para cada padrão de acabamento dentro do orçamento de R$ 400.000,00:
 1.  **Padrão Baixo** (R$ 2.556,34 / m²): Área de construção estimada em **156,47 m²**.
@@ -34,14 +34,14 @@ Abaixo, apresentamos os valores de referência comercial baseados na **Tabela 5 
 *Nota: Os honorários cobrem o projeto arquitetônico completo. Projetos complementares (estrutural, elétrico, hidrossanitário) e taxas de aprovação de órgãos municipais não estão inclusos.*
 
 > [!IMPORTANT]
-> ### 💡 AJUSTES ESPECIAIS (CONDIÇÃO DE AMIZADE)
+> ### AJUSTES ESPECIAIS (CONDIÇÃO DE AMIZADE)
 > Como forma de cortesia para a família, faremos as seguintes flexibilizações sobre os valores comerciais padrão:
 > 
 > 1. **Mudança de Entrada:** Entrada facilitada de **30%** no fechamento do contrato (em vez da recomendação padrão de 50%).
-> 2. **Base de Cobrança Reduzida + Desconto Adicional:** Em vez de faturar conforme a tipologia real final (Padrão Médio ou Alto), os honorários serão calculados utilizando a base de **Padrão Baixo (R$ 33.560,00)**. Sobre este valor, será aplicado um **desconto especial de 20%**.
+> 2. **Base de Cobrança Reduzida + Desconto Adicional:** Em vez de faturar conforme a tipologia real final (Padrão Médio ou Alto), os honorários serão calculados utilizando a base de **Padrão Baixo (R$ 33.560,00)**. Sobre este valor, será aplicado um **desconto especial de 10%**.
 > 
-> * **Cálculo Final:** R$ 33.560,00 (Padrão Baixo) - 20% (Desconto) = **R$ 26.848,00**
-> * **Economia Real:** Economia de **R$ 11.592,00** (em relação ao valor de tabela para Padrão Médio) ou **R$ 17.152,00** (para Padrão Alto).
+> * **Cálculo Final:** R$ 33.560,00 (Padrão Baixo) - 10% (Desconto) = **R$ 30.204,00**
+> * **Economia Real:** Economia de **R$ 8.236,00** (em relação ao valor de tabela para Padrão Médio) ou **R$ 13.796,00** (para Padrão Alto).
 
 ---
 
@@ -78,14 +78,14 @@ O processo de projetação é estruturado em etapas lógicas e sucessivas para g
 
 ### 4. CRONOGRAMA DE FATURAMENTO AJUSTADO
 
-O pagamento será realizado de forma proporcional à complexidade de cada fase de entrega (conforme Tabela 6 do CAU/BR), aplicando o **desconto de 20% sobre o valor base de Padrão Baixo** (R$ 33.560,00), resultando no custo de **R$ 26.848,00** para o projeto completo:
+O pagamento será realizado de forma proporcional à complexidade de cada fase de entrega (conforme Tabela 6 do CAU/BR), aplicando o **desconto de 10% sobre o valor base de Padrão Baixo** (R$ 33.560,00), resultando no custo de **R$ 30.204,00** para o projeto completo:
 
-*   **Custo Total com Desconto Familiar:** **R$ 26.848,00**
-*   **Sinal / Entrada (30% no fechamento do contrato):** **R$ 8.054,40**
-*   **Saldo Remanescente (70% diluído nas etapas):** **R$ 18.793,60**, faturados após a conclusão de cada fase de entrega:
-    *   **Entrega do Estudo Preliminar (10% do saldo):** **R$ 1.879,36**
-    *   **Entrega do Anteprojeto / Projeto Legal (30% do saldo):** **R$ 5.638,08**
-    *   **Entrega do Projeto Executivo / Compatibilização (60% do saldo):** **R$ 11.276,16**
+*   **Custo Total com Desconto Familiar:** **R$ 30.204,00**
+*   **Sinal / Entrada (30% no fechamento do contrato):** **R$ 9.061,20**
+*   **Saldo Remanescente (70% diluído nas etapas):** **R$ 21.142,80**, faturados após a conclusão de cada fase de entrega:
+    *   **Entrega do Estudo Preliminar (10% do saldo):** **R$ 2.114,28**
+    *   **Entrega do Anteprojeto / Projeto Legal (30% do saldo):** **R$ 6.342,84**
+    *   **Entrega do Projeto Executivo / Compatibilização (60% do saldo):** **R$ 12.685,68**
 
 ---
 

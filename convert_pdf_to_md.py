@@ -161,15 +161,22 @@ def convert_pdf_to_md(pdf_path, md_path):
     print(f"Saved: {os.path.basename(md_path)}\n")
 
 def main():
-    workspace_dir = r"c:\Users\eduardo.figueira\Documents\preço arq"
+    if len(sys.argv) > 1:
+        workspace_dir = sys.argv[1]
+    else:
+        workspace_dir = os.path.dirname(os.path.abspath(__file__))
     
+    if not os.path.exists(workspace_dir):
+        print(f"Directory not found: {workspace_dir}")
+        return
+        
     pdf_files = [f for f in os.listdir(workspace_dir) if f.lower().endswith(".pdf")]
     
     if not pdf_files:
-        print("No PDF files found in the directory.")
+        print(f"No PDF files found in directory: {workspace_dir}")
         return
         
-    print(f"Found {len(pdf_files)} PDF files to convert.\n")
+    print(f"Found {len(pdf_files)} PDF files to convert in {workspace_dir}.\n")
     
     for filename in pdf_files:
         pdf_path = os.path.join(workspace_dir, filename)
